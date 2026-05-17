@@ -1,0 +1,16 @@
+# node_modules and build artifacts
+node_modules/
+*.vsix
+out/
+
+# VSCode settings (local dev only)
+.vscode/
+
+# Antigravity skill/agent folders (test data, not part of the extension)
+.agent/
+.agents/
+skills/
+
+# OS files
+.DS_Store
+Thumbs.db

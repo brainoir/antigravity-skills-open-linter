@@ -1,0 +1,19 @@
+{
+  "name": "antigravity-skills-open-linter",
+  "displayName": "Antigravity Skills Open Linter",
+  "description": "Open-source security, semantic, and structure linter for Antigravity IDE Agent Skills",
+  "publisher": "a01xxx",
+  "version": "0.1.0",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brainoir/antigravity-skills-open-linter"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js"
+}
